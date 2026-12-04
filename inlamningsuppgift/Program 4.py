@@ -1,0 +1,1 @@
+print("Du ska betala:",129 * 3, "kr.")

@@ -1,0 +1,6 @@
+def subtract (x, y):
+    svaret = x - y
+    return svaret 
+
+print(subtract(5, 3))
+print(subtract(10, 4))

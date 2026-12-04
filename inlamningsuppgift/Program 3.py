@@ -1,0 +1,1 @@
+print("Dag\t Ämne\n Måndag\t Programmering\n Tisdag\t Svenska")

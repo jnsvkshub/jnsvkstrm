@@ -1,0 +1,1 @@
+print("Programmering\t" * 15)

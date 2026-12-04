@@ -1,0 +1,10 @@
+land = "Sverige_basta_landet_ever"
+print(land[:4])
+print(land[3:6])
+print(land[4:16])
+print(land[5:])
+print(land[3:])
+print(land[2:3])
+print(land[16:22])
+print(land[4:8])
+print(land[18:26])
